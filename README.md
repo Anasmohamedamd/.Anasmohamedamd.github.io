@@ -31,6 +31,6 @@ It showcases my projects, skills, and web development work using **HTML, CSS, an
 5. Enabled GitHub Pages (branch: main, folder: /root)
 
 6. Accessed my live site at
-👉 https://anasmohamedamd.github.io/.Anasmohamedamd.github.io/
+👉 https://anasmohamedamd.github.io/
 
 
